@@ -1,182 +1,79 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" width="100%" alt="Aryan Singh Rana — Full Stack Developer">
-</picture>
+<img src="./assets/banner.svg" width="100%" alt="Aryan Singh Rana — animated banner with a swinging ghanti, moonlit haveli and payal footprints"/>
 
-<br>
+**BTech AI/ML · AKTU · 3rd Semester · India**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=850&color=84936A&center=true&vCenter=true&width=650&lines=Namaste+%F0%9F%99%8F+I'm+Aryan+Singh+Rana;Full+Stack+%26+App+Developer+in+the+making;AI+%26+Open+Source+Explorer;Learning+%E2%80%A2+Building+%E2%80%A2+Improving" alt="Animated introduction">
-
-<br>
-
-<img src="./assets/profile.gif" width="180" alt="Aryan's animated portrait">
-
-<br>
-
-<img src="./divider.svg" width="100%" alt="Decorative growing vine divider">
-
-**Student Developer · Noida, India · 2nd Year**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Aryan2969-303b32?style=flat-square&logo=github&logoColor=white)](https://github.com/Aryan2969)
-[![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%7C%20App%20Dev%20%7C%20AI-727d5b?style=flat-square)](#)
-[![Status](https://img.shields.io/badge/Status-Learning%20%26%20Building-b86e51?style=flat-square)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-Aryan2969-101736?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aryan2969)
+[![Focus](https://img.shields.io/badge/Focus-AI%2FML%20%7C%20Animation%20%7C%20Open%20Source-ffb454?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Building%20Every%20Day-7ee0c3?style=for-the-badge)](#)
 
 </div>
 
-## 🌿 Namaste! A little about me
+## 🔔 Namaste! Main Aryan hoon
 
-I'm **Aryan Singh Rana**, a 2nd-year student at **Hi-Tech Institute of Engineering and Technology**.
+Main **Aryan Singh Rana** hoon — AKTU se **BTech AI/ML** ka student, aur raat ko ek **horror animation creator**.
+Din mein code aur machine learning, raat mein kahaniyan jahan ghanti khud bajti hai aur payal ki awaaz
+bina pairon ke aati hai. Mera maanna hai: **jo cheez dil se banti hai, woh logon tak zaroor pahunchti hai.**
 
-I enjoy exploring how things work on the web — from crafting a user interface to connecting APIs, backend logic and databases. Most of my learning happens by building projects, debugging them and trying to make the next version better.
+- 🎓 **Padhai:** BTech AI/ML, 3rd semester — Maths, DSTL, COA aur ML ki neev mazboot kar raha hoon.
+- 🎬 **Creation:** Apni YouTube/Instagram horror animation series bana raha hoon — original kahaniyan, 3D characters, har part suspense par khatam.
+- 🤖 **AI:** AI tools ko sirf use nahi karta, unse poora workflow banata hoon — script, voice, animation, editing.
+- 🌱 **Open Source:** Roz seekhna, real issues fix karna, aur community ko wapas dena — yahi mera daily goal hai.
 
-- 🌱 Currently strengthening my **React, JavaScript and backend** fundamentals.
-- 🛠️ Building with **Node.js, Express.js, MongoDB and Mongoose**.
-- 🧠 Exploring **Python and Retrieval-Augmented Generation (RAG)**.
-- 📍 Based in **Noida, India**.
-- 📱 Learning **App Development** and exploring new skills.
-- 🌍 Interested in **open-source contribution**, learning and collaboration.
+## 🛠️ Meri Skill Orbit
 
-## ✨ Present status
+<div align="center">
+<img src="./assets/skills-orbit.svg" width="560" alt="Animated orbit of Aryan's skills"/>
+</div>
 
-| Now | Exploring next |
+| Area | Tools |
 |---|---|
-| React.js & JavaScript practice | Better UI and frontend architecture |
-| Express APIs & MongoDB | Full-stack application design |
-| PDF Q&A RAG project | Practical AI applications |
-| App development basics | Building mobile apps |
-| Open-source contributions | Meaningful pull requests |
+| 💻 Languages | Python · JavaScript · C |
+| 🌐 Web | React · Node.js · Express · MongoDB |
+| 🤖 AI/ML | Machine Learning basics · AI video workflow · Prompt design |
+| 🎬 Animation | Three.js · FFmpeg · Remotion · GSAP |
+| 🔧 Dev | Git · GitHub · Linux |
 
-## 🧰 Tech I use
+## 🎬 Projects
+
+### 🔔 Teesri Ghanti — Horror Animation Series
+Meri original horror series. Ek haveli, ek ghanti jo khud bajti hai, aur ek sawaal —
+*teesri ghanti baji toh kya hoga?* 13 parts, har part cliffhanger par khatam,
+3D animated characters, har character ki apni awaaz, aur payal/ghanti ki asli awaaz ke saath.
+
+### 🎭 AI Drama Videos
+Photorealistic short-drama videos — consistent characters, film-style camera angles,
+Hindi voice ke saath English subtitles. Multi-language audience ke liye banaye ja rahe hain.
+
+### 🏃 Underdog Athlete Story
+Ek chhote athlete ki motivational animated kahani — Hindi aur English, dono versions mein.
+
+## 🌱 Open Source
+
+- Real issues padhna, samajhna aur saaf, chhota fix bhejna — spam PR nahi, quality PR.
+- Har contribution se kuch naya seekhna: code style, tests, review process.
+- Goal: bade projects mein aise contributions jo sach mein merge hon aur kaam aayein.
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,js,python,react,nodejs,express,mongodb,git,github&perline=9" alt="C++, JavaScript, Python, React, Node.js, Express, MongoDB, Git and GitHub">
+<img src="https://github-readme-stats.vercel.app/api?username=Aryan2969&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070b1e&title_color=ffb454&icon_color=7ee0c3&text_color=ffffff" alt="Aryan's GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan2969&layout=compact&theme=tokyonight&hide_border=true&bg_color=070b1e&title_color=ffb454&text_color=ffffff" alt="Top languages"/>
 
 </div>
 
-<details>
-<summary><strong>Show my full toolkit</strong></summary>
+## 🤝 Connect
 
-- **Languages:** C++, JavaScript, Python
-- **Frontend:** React.js
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB, Mongoose
-- **Tools:** Git, GitHub
-
-</details>
-
-## 🚀 Projects & things I've been building
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏦 SHG Savings & Micro-Loan Tracker
-
-A group savings and micro-loan management app with member workflows, savings records and loan tracking.
-
-**Stack:** Node.js · Express.js · MongoDB · EJS
-
-[Explore project ↗](https://github.com/Aryan2969/shg-savings-loan-tracker)
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 PDF Q&A RAG Chatbot
-
-A document question-answering project that explores retrieval-augmented generation and answers grounded in PDF content.
-
-**Stack:** Python · LangChain · Embeddings · ChromaDB
-
-*Learning project*
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌦️ Weather App
-
-A weather app focused on API-driven data and a simple user experience.
-
-**Stack:** JavaScript · React · Weather API
-
-[Explore project ↗](https://github.com/Aryan2969/wheather-assignment-5)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 Makelane
-
-A web product project exploring modern frontend experiences and backend integrations.
-
-**Stack:** Next.js · Supabase
-
-*In progress*
-
-</td>
-</tr>
-</table>
-
-## 📊 GitHub corner
+- 💬 GitHub par follow karo: [@Aryan2969](https://github.com/Aryan2969)
+- 🎬 Horror series aur AI drama videos jald aa rahe hain — stay tuned!
+- 💡 Collaboration, open source ya animation par baat karni ho toh issue/discussion kholo.
 
 <div align="center">
 
-<a href="https://github.com/Aryan2969">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aryan2969&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent&title_color=84936A&icon_color=B86E51&text_color=9BA397" alt="GitHub stats">
-</a>
-<a href="https://github.com/Aryan2969">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan2969&layout=compact&hide_border=true&theme=transparent&title_color=84936A&text_color=9BA397" alt="Top languages">
-</a>
+<img src="./assets/wave.svg" width="100%" alt="Animated wave divider"/>
 
-<br>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan2969&bg_color=00000000&color=9BA397&line=84936A&point=B86E51&area=true&hide_border=true" alt="Contribution activity graph">
-
-</div>
-
-<details>
-<summary><strong>🏆 Show GitHub trophies</strong></summary>
-<br>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aryan2969&theme=gruvbox&no-frame=true&no-bg=true&margin-w=8" width="95%" alt="GitHub trophies">
-</div>
-</details>
-
-<div align="center">
-
-### 🐍 Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aryan2969/Aryan2969/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aryan2969/Aryan2969/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Aryan2969/Aryan2969/output/github-snake.svg" />
-</picture>
-
-</div>
-
-## 🌱 What I'm working towards
-
-- Building complete projects from UI to database.
-- Becoming more confident with React and modern JavaScript.
-- Writing clean APIs and understanding backend architecture.
-- Exploring AI-powered tools and document-based Q&A.
-- Learning app development and picking up new skills along the way.
-- Contributing to projects and learning with other developers.
-
-<div align="center">
-
-<img src="./divider.svg" width="100%" alt="Decorative growing vine divider">
-
-### Thanks for stopping by 🌍
-
-**Let's learn, build and make something useful.**
-
-[![Follow on GitHub](https://img.shields.io/badge/Follow%20my%20journey-303b32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aryan2969)
-
-<sub>Made with curiosity · Updated as I grow</sub>
+*“Code likhta hoon, kahaniyan jagata hoon.”* 🔔
 
 </div>
