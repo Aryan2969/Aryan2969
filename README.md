@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Aryan Singh Rana — animated banner with a swinging ghanti, moonlit haveli and payal footprints"/>
+<img src="./assets/banner.svg" width="100%" alt="Aryan Singh Rana — animated banner"/>
 
 **BTech AI/ML · AKTU · 3rd Semester · India**
 
@@ -10,15 +10,14 @@
 
 </div>
 
-## 🔔 Namaste! Main Aryan hoon
+## 👋 Namaste! Main Aryan hoon
 
-Main **Aryan Singh Rana** hoon — AKTU se **BTech AI/ML** ka student, aur raat ko ek **horror animation creator**.
-Din mein code aur machine learning, raat mein kahaniyan jahan ghanti khud bajti hai aur payal ki awaaz
-bina pairon ke aati hai. Mera maanna hai: **jo cheez dil se banti hai, woh logon tak zaroor pahunchti hai.**
+Main **Aryan Singh Rana** hoon — AKTU se **BTech AI/ML** ka student.
+Code, machine learning aur 3D animation mein interest hai. Mera maanna hai: **jo cheez dil se banti hai, woh logon tak zaroor pahunchti hai.**
 
 - 🎓 **Padhai:** BTech AI/ML, 3rd semester — Maths, DSTL, COA aur ML ki neev mazboot kar raha hoon.
-- 🎬 **Creation:** Apni YouTube/Instagram horror animation series bana raha hoon — original kahaniyan, 3D characters, har part suspense par khatam.
-- 🤖 **AI:** AI tools ko sirf use nahi karta, unse poora workflow banata hoon — script, voice, animation, editing.
+- 🎬 **Interest:** 3D animation aur creative coding explore karta hoon.
+- 🤖 **AI:** AI tools ko sirf use nahi karta, unse practical workflows banana seekh raha hoon.
 - 🌱 **Open Source:** Roz seekhna, real issues fix karna, aur community ko wapas dena — yahi mera daily goal hai.
 
 ## 🛠️ Meri Skill Orbit
@@ -31,23 +30,15 @@ bina pairon ke aati hai. Mera maanna hai: **jo cheez dil se banti hai, woh logon
 |---|---|
 | 💻 Languages | Python · JavaScript · C |
 | 🌐 Web | React · Node.js · Express · MongoDB |
-| 🤖 AI/ML | Machine Learning basics · AI video workflow · Prompt design |
+| 🤖 AI/ML | Machine Learning basics · Prompt design |
 | 🎬 Animation | Three.js · FFmpeg · Remotion · GSAP |
 | 🔧 Dev | Git · GitHub · Linux |
 
-## 🎬 Projects
+## 🎬 Interests & Learning
 
-### 🔔 Teesri Ghanti — Horror Animation Series
-Meri original horror series. Ek haveli, ek ghanti jo khud bajti hai, aur ek sawaal —
-*teesri ghanti baji toh kya hoga?* 13 parts, har part cliffhanger par khatam,
-3D animated characters, har character ki apni awaaz, aur payal/ghanti ki asli awaaz ke saath.
-
-### 🎭 AI Drama Videos
-Photorealistic short-drama videos — consistent characters, film-style camera angles,
-Hindi voice ke saath English subtitles. Multi-language audience ke liye banaye ja rahe hain.
-
-### 🏃 Underdog Athlete Story
-Ek chhote athlete ki motivational animated kahani — Hindi aur English, dono versions mein.
+- 3D animation aur creative coding ke experiments
+- AI/ML concepts ko chhote projects mein apply karna
+- Open-source code padhna aur quality contributions karna
 
 ## 🌱 Open Source
 
@@ -67,13 +58,12 @@ Ek chhote athlete ki motivational animated kahani — Hindi aur English, dono ve
 ## 🤝 Connect
 
 - 💬 GitHub par follow karo: [@Aryan2969](https://github.com/Aryan2969)
-- 🎬 Horror series aur AI drama videos jald aa rahe hain — stay tuned!
 - 💡 Collaboration, open source ya animation par baat karni ho toh issue/discussion kholo.
 
 <div align="center">
 
 <img src="./assets/wave.svg" width="100%" alt="Animated wave divider"/>
 
-*“Code likhta hoon, kahaniyan jagata hoon.”* 🔔
+*“Code likhta hoon, roz kuch naya seekhta hoon.”*
 
 </div>

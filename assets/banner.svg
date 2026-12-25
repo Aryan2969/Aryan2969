@@ -136,7 +136,7 @@
 <text x="600" y="196" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="72" font-weight="800" fill="url(#nameG)">ARYAN SINGH RANA</text>
 <g opacity="0"><text x="600" y="238" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="27" font-weight="600" fill="#ffd9a0">BTech AI / ML  ·  AKTU</text>
 <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></g>
-<g opacity="0"><text x="600" y="238" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="27" font-weight="600" fill="#ffd9a0">Horror Animation Creator</text>
+<g opacity="0"><text x="600" y="238" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="27" font-weight="600" fill="#ffd9a0">3D Animation Explorer</text>
 <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.2s" begin="3.2s" repeatCount="indefinite"/></g>
 <g opacity="0"><text x="600" y="238" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="27" font-weight="600" fill="#ffd9a0">Open Source Contributor</text>
 <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.2s" begin="6.4s" repeatCount="indefinite"/></g>
